@@ -2,7 +2,7 @@ Welcome to the sprinkles wiki!
 
 Sign in page
 
-![](http://i58.tinypic.com/11uzux0.png)
+![](http://i57.tinypic.com/2i1dqtw.png)
 
 Dashboard page
 
